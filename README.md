@@ -80,7 +80,7 @@
       <h3>🤖 PDF RAG Chatbot</h3>
       <p><em>Python &nbsp;·&nbsp; LangChain &nbsp;·&nbsp; VectorDB</em></p>
       <p>Chatbot that answers questions from uploaded PDFs using a full RAG pipeline — document loading, text splitting, embeddings, and semantic vector retrieval.</p>
-      <a href="https://github.com/RanganathChintha">
+      <a href="https://github.com/RanganathChintha/doc_chatbot">
         <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/>
       </a>
     </td>
@@ -88,7 +88,7 @@
       <h3>🛒 Price Compario</h3>
       <p><em>Flask &nbsp;·&nbsp; Python</em></p>
       <p>E-commerce price comparison platform that fetches product data across multiple vendors and dynamically highlights the best deals using smart matching algorithms.</p>
-      <a href="https://github.com/RanganathChintha">
+      <a href="https://github.com/RanganathChintha/Price-Compario">
         <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/>
       </a>
     </td>
@@ -98,7 +98,7 @@
       <h3>🍔 MERN Food Delivery App</h3>
       <p><em>MongoDB &nbsp;·&nbsp; Express &nbsp;·&nbsp; React &nbsp;·&nbsp; Node.js</em></p>
       <p>Full-stack food delivery platform with JWT authentication, role-based access control, 15+ RESTful APIs, and real-time order tracking.</p>
-      <a href="https://github.com/RanganathChintha">
+      <a href="https://github.com/RanganathChintha/Food_Delivery">
         <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/>
       </a>
     </td>
@@ -106,7 +106,7 @@
       <h3>🛡️ OWASP Vulnerability Scanner</h3>
       <p><em>Python &nbsp;·&nbsp; Flask</em></p>
       <p>Automated scanner targeting OWASP Top 10 vulnerabilities — SQL Injection, XSS, IDOR, and Broken Access Control — with a real-time Flask dashboard.</p>
-      <a href="https://github.com/RanganathChintha">
+      <a href="https://github.com/RanganathChintha/owasp-web-scanner">
         <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/>
       </a>
     </td>
